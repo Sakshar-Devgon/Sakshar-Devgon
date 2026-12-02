@@ -29,16 +29,24 @@ I build production mobile applications that teams rely on daily, along with the 
 
 ## 📲 Production Apps
 
-<div align="center">
-  <img src="./assets/app-showcase.svg" width="100%" alt="3D animated showcase of CMS Business, Q-Inspect, and Rideshare mobile screens"/>
-</div>
-
-<br/>
-
-| App | What it does | Built with |
-| :--- | :--- | :--- |
-| **CMS Business** | Solar asset monitoring with real-time performance, loss analytics, and revenue intelligence across a plant portfolio. | `React Native` · `REST APIs` · `Data Visualization` |
-| **Q-Inspect** | Solar project quality management: MQAP tracking, material inspection, supplier quality control, and NCR tracking. | `React Native` · `Keycloak` · `MMKV` |
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/cms-business.jpg" width="100%" alt="CMS Business — Solar Asset Monitoring App"/>
+      <br/><br/>
+      <b>CMS Business</b><br/>
+      <sub>Solar asset monitoring with real-time performance, loss analytics, and revenue intelligence across a plant portfolio.</sub><br/>
+      <code>React Native</code> · <code>REST APIs</code> · <code>Data Visualization</code>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/q-inspect.jpg" width="100%" alt="Q-Inspect — Solar Quality Management App"/>
+      <br/><br/>
+      <b>Q-Inspect</b><br/>
+      <sub>Solar project quality management: MQAP tracking, material inspection, supplier quality control, and NCR tracking.</sub><br/>
+      <code>React Native</code> · <code>Keycloak</code> · <code>MMKV</code>
+    </td>
+  </tr>
+</table>
 
 ## 🧰 Tech Arsenal
 
@@ -62,15 +70,6 @@ I build production mobile applications that teams rely on daily, along with the 
   | **Core CS** | `Data Structures & Algorithms` · `OOP` · `DBMS` · `Operating Systems` |
 </details>
 
-## 🚀 Side Projects
-
-| Project | Overview | Stack |
-| :--- | :--- | :--- |
-| **[WAGENX](https://sakshardevgon.vercel.app/)** | Automotive customization and booking platform featuring a 60 FPS WebGL 3D car configurator, RBAC admin dashboard, AI chatbot, and companion mobile app. | `React 18` · `TypeScript` · `Three.js` · `Spring Boot` · `PostgreSQL` · `Docker` |
-| **Rideshare** | Android ride-sharing app with live routes, fare calculation, and women-only matching. | `Kotlin` · `Jetpack Compose` · `Firebase` |
-| **Kribb** | Real estate app with multi-filter search, OTP-based MFA, and row-level security. | `React Native (Expo)` · `Supabase` · `Clerk` |
-| **Devgon Ayurvedic** | E-commerce platform with a product catalog, checkout flow, and admin panel. | `React` · `Tailwind CSS` · `Firebase` |
-
 ## 💼 Experience
 
 - **App Developer** · **EnergXIQ (Jakson Green)** · *Aug 2026 – Present*
@@ -87,10 +86,10 @@ I build production mobile applications that teams rely on daily, along with the 
 ## 📊 Activity & 3D Contribution Skyline
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Sakshar-Devgon/Sakshar-Devgon/output/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D GitHub contribution skyline"/>
+  <img src="./assets/contrib-skyline.svg" width="100%" alt="3D GitHub contribution skyline"/>
   <br/><br/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sakshar-Devgon&show_icons=true&theme=transparent&hide_border=true&title_color=4ADE80&text_color=9CA3AF&icon_color=22C55E" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakshar-Devgon&layout=compact&theme=transparent&hide_border=true&title_color=4ADE80&text_color=9CA3AF" alt="Most used languages"/>
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Sakshar-Devgon&show_icons=true&bg_color=050A07&border_color=166534&title_color=4ADE80&text_color=9CA3AF&icon_color=22C55E" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Sakshar-Devgon&layout=compact&bg_color=050A07&border_color=166534&title_color=4ADE80&text_color=9CA3AF" alt="Most used languages"/>
   <br/><br/>
 
   <a href="https://sakshardevgon.vercel.app"><img src="https://img.shields.io/badge/LET'S_BUILD_SOMETHING_GREAT-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Let's build something great"/></a>
