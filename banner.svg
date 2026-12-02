@@ -201,27 +201,27 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="6.5s" repeatCount="indefinite"/>
   </g>
 
-  <!-- Floating Chips -->
-  <g font-family="'Fira Code',monospace" font-size="12.5" fill="#bbf7d0" text-anchor="middle">
+  <!-- Floating Chips (positioned cleanly with zero phone overlap) -->
+  <g font-family="'Fira Code',monospace" font-size="12" fill="#bbf7d0" text-anchor="middle">
     <g>
-      <rect x="1062" y="96" width="112" height="32" rx="8" fill="#052e16" fill-opacity="0.7" stroke="#22c55e" stroke-opacity="0.5"/>
-      <text x="1118" y="116">Spring Boot</text>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="4.8s" repeatCount="indefinite"/>
+      <rect x="1064" y="92" width="112" height="30" rx="8" fill="#052e16" fill-opacity="0.8" stroke="#22c55e" stroke-opacity="0.55"/>
+      <text x="1120" y="111">Spring Boot</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="4.8s" repeatCount="indefinite"/>
     </g>
     <g>
-      <rect x="1050" y="308" width="124" height="32" rx="8" fill="#052e16" fill-opacity="0.7" stroke="#22c55e" stroke-opacity="0.5"/>
-      <text x="1112" y="328">React Native</text>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="6s" repeatCount="indefinite"/>
+      <rect x="1054" y="312" width="122" height="30" rx="8" fill="#052e16" fill-opacity="0.8" stroke="#22c55e" stroke-opacity="0.55"/>
+      <text x="1115" y="331">React Native</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -11;0 0" dur="6s" repeatCount="indefinite"/>
     </g>
     <g>
-      <rect x="652" y="152" width="104" height="32" rx="8" fill="#052e16" fill-opacity="0.7" stroke="#22c55e" stroke-opacity="0.5"/>
-      <text x="704" y="172">Android</text>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="5.2s" repeatCount="indefinite"/>
+      <rect x="614" y="148" width="96" height="30" rx="8" fill="#052e16" fill-opacity="0.8" stroke="#22c55e" stroke-opacity="0.55"/>
+      <text x="662" y="167">Android</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5.2s" repeatCount="indefinite"/>
     </g>
     <g>
-      <rect x="680" y="308" width="84" height="32" rx="8" fill="#052e16" fill-opacity="0.7" stroke="#22c55e" stroke-opacity="0.5"/>
-      <text x="722" y="328">iOS</text>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -11;0 0" dur="5.7s" repeatCount="indefinite"/>
+      <rect x="646" y="312" width="76" height="30" rx="8" fill="#052e16" fill-opacity="0.8" stroke="#22c55e" stroke-opacity="0.55"/>
+      <text x="684" y="331">iOS</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="5.7s" repeatCount="indefinite"/>
     </g>
   </g>
 </svg>
