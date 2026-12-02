@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+  <title id="title">CMS Business and Q-Inspect app showcase</title>
+  <desc id="desc">Two polished mobile dashboard mockups, one for solar plant analytics and one for project quality inspections.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1020"/>
+      <stop offset=".55" stop-color="#11172a"/>
+      <stop offset="1" stop-color="#17122d"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#39ff14"/>
+      <stop offset="1" stop-color="#00a884"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#bd8cff"/>
+      <stop offset="1" stop-color="#6e40c9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop stop-color="#39ff14" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#39ff14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx=".5" cy=".5" r=".5">
+      <stop stop-color="#a371f7" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="470" rx="22" fill="url(#bg)"/>
+  <circle cx="345" cy="210" r="290" fill="url(#glow)"/>
+  <circle cx="850" cy="205" r="310" fill="url(#glow2)"/>
+  <path d="M0 348h1200" stroke="#fff" stroke-opacity=".06"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="74" y="82" fill="#39ff14" font-size="12" font-weight="700" letter-spacing="3">SHIPPED TO PRODUCTION</text>
+    <text x="74" y="119" fill="#e6edf3" font-size="29" font-weight="700">Mobile tools for real-world work</text>
+    <text x="74" y="149" fill="#8b949e" font-size="15">Solar performance. Project quality. Built for the field.</text>
+
+    <g transform="translate(145 178)">
+      <rect x="0" y="0" width="270" height="225" rx="30" fill="#06090f" stroke="#3ddc84" stroke-opacity=".75" stroke-width="2"/>
+      <rect x="102" y="10" width="66" height="6" rx="3" fill="#30363d"/>
+      <text x="24" y="47" fill="#e6edf3" font-size="12" font-weight="700" letter-spacing="1">CMS BUSINESS</text>
+      <text x="24" y="76" fill="#8b949e" font-size="10">PLANT OVERVIEW</text>
+      <text x="24" y="108" fill="#e6edf3" font-size="28" font-weight="700">94.8%</text>
+      <text x="136" y="106" fill="#39ff14" font-size="10">↑ 4.2% this month</text>
+      <rect x="24" y="123" width="222" height="66" rx="12" fill="#111a24" stroke="#263542"/>
+      <path d="M38 169 C60 160 68 170 86 150 S112 160 130 140 S159 151 177 132 S206 144 232 130" fill="none" stroke="url(#green)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M38 176 C60 168 68 179 86 158 S112 169 130 148 S159 160 177 141 S206 153 232 139" fill="none" stroke="#39ff14" stroke-opacity=".12" stroke-width="16" stroke-linecap="round"/>
+      <rect x="24" y="198" width="98" height="8" rx="4" fill="#27323c"/>
+      <rect x="24" y="198" width="65" height="8" rx="4" fill="#3ddc84"/>
+      <circle cx="224" cy="202" r="4" fill="#39ff14"/>
+    </g>
+    <text x="280" y="424" fill="#e6edf3" font-size="15" font-weight="700" text-anchor="middle">CMS BUSINESS</text>
+    <text x="280" y="443" fill="#8b949e" font-size="11" text-anchor="middle">LIVE SOLAR INTELLIGENCE</text>
+
+    <g transform="translate(785 178)">
+      <rect x="0" y="0" width="270" height="225" rx="30" fill="#06090f" stroke="#a371f7" stroke-opacity=".85" stroke-width="2"/>
+      <rect x="102" y="10" width="66" height="6" rx="3" fill="#30363d"/>
+      <text x="24" y="47" fill="#e6edf3" font-size="12" font-weight="700" letter-spacing="1">Q-INSPECT</text>
+      <text x="24" y="76" fill="#8b949e" font-size="10">INSPECTION SUMMARY</text>
+      <rect x="24" y="91" width="222" height="50" rx="12" fill="#171526" stroke="#342b4c"/>
+      <circle cx="50" cy="116" r="13" fill="none" stroke="#39344a" stroke-width="5"/>
+      <path d="M50 103 A13 13 0 1 1 39 123" fill="none" stroke="url(#purple)" stroke-width="5" stroke-linecap="round"/>
+      <text x="74" y="113" fill="#e6edf3" font-size="12" font-weight="700">MQAP progress</text>
+      <text x="74" y="129" fill="#a371f7" font-size="10">82% complete</text>
+      <rect x="24" y="151" width="222" height="36" rx="10" fill="#11151d"/>
+      <circle cx="43" cy="169" r="6" fill="#39ff14"/>
+      <text x="58" y="173" fill="#c9d1d9" font-size="10">Material inspection</text>
+      <text x="226" y="173" fill="#39ff14" font-size="10" text-anchor="end">PASSED</text>
+      <rect x="24" y="196" width="222" height="16" rx="8" fill="url(#purple)" fill-opacity=".85"/>
+      <text x="135" y="207" fill="#fff" font-size="8" font-weight="700" text-anchor="middle" letter-spacing="1">VIEW INSPECTION</text>
+    </g>
+    <text x="920" y="424" fill="#e6edf3" font-size="15" font-weight="700" text-anchor="middle">Q-INSPECT</text>
+    <text x="920" y="443" fill="#8b949e" font-size="11" text-anchor="middle">QUALITY BUILT INTO EVERY STEP</text>
+
+    <g transform="translate(542 246)">
+      <circle cx="58" cy="58" r="58" fill="#101620" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M28 58h60M58 28v60" stroke="#fff" stroke-opacity=".12" stroke-width="1"/>
+      <path d="M42 60l11 11 22-25" fill="none" stroke="#39ff14" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="58" cy="58" r="68" fill="none" stroke="#39ff14" stroke-opacity=".12" stroke-dasharray="3 8"/>
+    </g>
+  </g>
+</svg>

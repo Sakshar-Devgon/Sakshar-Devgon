@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>README Concept Gallery</title>
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--txt:#e6edf3;--mut:#8b949e;--g:#39ff14;--p:#a371f7;--b:#58a6ff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font-family:-apple-system,Segoe UI,Inter,sans-serif;padding:40px 20px 80px}
+  .wrap{max-width:980px;margin:0 auto}
+  h1{font-size:28px;margin-bottom:6px}
+  .sub{color:var(--mut);margin-bottom:36px}
+  .concept{margin-bottom:56px}
+  .label{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+  .num{background:var(--g);color:#000;font-weight:700;border-radius:6px;padding:2px 9px;font-size:13px}
+  .label h2{font-size:18px}
+  .note{color:var(--mut);font-size:13px;margin-top:10px}
+  .frame{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;position:relative}
+
+  /* 1 HERO */
+  .hero{height:340px;display:grid;place-items:center;text-align:center;perspective:700px;background:radial-gradient(circle at 50% 0%,#2a1f5c 0%,#0d1117 65%)}
+  .grid{position:absolute;left:-20%;right:-20%;bottom:-40px;height:200px;transform:rotateX(65deg);transform-origin:bottom;
+    background-image:linear-gradient(var(--g) 1px,transparent 1px),linear-gradient(90deg,var(--g) 1px,transparent 1px);background-size:40px 40px;opacity:.25;animation:slide 2s linear infinite}
+  @keyframes slide{to{background-position:0 40px}}
+  .hero h3{font-size:56px;letter-spacing:4px;font-weight:800;background:linear-gradient(90deg,#fff,var(--g),var(--p),#fff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite;position:relative}
+  @keyframes shine{to{background-position:300% 0}}
+  .hero p{color:var(--mut);margin-top:8px;position:relative}
+  .chip{position:absolute;padding:8px 14px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(6px);font-size:12px;font-family:monospace;animation:float 5s ease-in-out infinite}
+  .c1{left:8%;top:22%}.c2{right:9%;top:30%;animation-delay:-1.5s}.c3{left:15%;bottom:22%;animation-delay:-3s}.c4{right:14%;bottom:18%;animation-delay:-2s}
+  @keyframes float{50%{transform:translateY(-14px)}}
+
+  /* 2 PHONES */
+  .phones{height:420px;display:flex;justify-content:center;align-items:center;gap:0;perspective:1200px;background:linear-gradient(135deg,#0d1117,#1b1340)}
+  .phone{width:170px;height:340px;border-radius:30px;border:6px solid #2d333b;background:#0b0f14;padding:14px;position:relative;box-shadow:0 30px 60px rgba(0,0,0,.6);transition:transform .5s}
+  .p1{transform:rotateY(35deg) translateX(30px) translateZ(-40px)}
+  .p2{transform:translateZ(60px);z-index:2;box-shadow:0 40px 80px rgba(57,255,20,.15)}
+  .p3{transform:rotateY(-35deg) translateX(-30px) translateZ(-40px)}
+  .phones:hover .p1{transform:rotateY(20deg) translateX(10px)}
+  .phones:hover .p3{transform:rotateY(-20deg) translateX(-10px)}
+  .notch{width:50px;height:6px;background:#2d333b;border-radius:4px;margin:0 auto 12px}
+  .bar{height:10px;border-radius:5px;background:#21262d;margin:8px 0}
+  .blk{height:70px;border-radius:12px;margin:10px 0}
+  .pill{display:inline-block;height:22px;width:60px;border-radius:11px;margin-right:6px}
+
+  /* 3 ORBIT */
+  .orbit{height:420px;display:grid;place-items:center;background:radial-gradient(circle,#1a1f2b,#0d1117 70%)}
+  .core{width:90px;height:90px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--g),#0a7a00);display:grid;place-items:center;color:#000;font-weight:800;box-shadow:0 0 50px rgba(57,255,20,.6);z-index:3;position:absolute}
+  .ring{position:absolute;border:1px dashed rgba(255,255,255,.15);border-radius:50%;display:grid;place-items:center}
+  .r1{width:230px;height:230px;animation:spin 14s linear infinite}
+  .r2{width:340px;height:340px;animation:spin 22s linear infinite reverse}
+  .r3{width:450px;height:450px;animation:spin 32s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .it{position:absolute;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:600;background:#0d1117;border:1px solid currentColor}
+  .ring .it{animation:unspin inherit}
+  .r1 .it{animation:spin 14s linear infinite reverse}.r2 .it{animation:spin 22s linear infinite}.r3 .it{animation:spin 32s linear infinite reverse}
+  .it.t{top:-14px}.it.b{bottom:-14px}.it.l{left:-30px}.it.rr{right:-30px}
+
+  /* 4 NEOFETCH */
+  .nf{padding:26px;font-family:ui-monospace,Menlo,monospace;font-size:13px;display:flex;gap:30px;flex-wrap:wrap;background:#0a0d12}
+  .nf pre{color:var(--g);line-height:1.15;font-size:12px}
+  .nf .rows div{margin:3px 0}.k{color:var(--p)}.v{color:var(--txt)}
+  .cur{display:inline-block;width:8px;height:14px;background:var(--g);animation:blink 1s steps(1) infinite;vertical-align:middle}
+  @keyframes blink{50%{opacity:0}}
+
+  /* 5 SKYLINE */
+  .sky{height:380px;display:grid;place-items:center;background:linear-gradient(#0d1117,#10192b)}
+  svg{max-width:100%}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>README Concept Gallery</h1>
+  <p class="sub">Five ideas for a standout GitHub profile. On GitHub these would ship as animated SVG, GIF or MP4, since READMEs can't run JS or CSS 3D. Hover the phones for a tilt effect.</p>
+
+  <div class="concept">
+    <div class="label"><span class="num">1</span><h2>Animated hero banner</h2></div>
+    <div class="frame hero">
+      <div class="grid"></div>
+      <div class="chip c1">Kotlin</div><div class="chip c2">React Native</div>
+      <div class="chip c3">Spring Boot</div><div class="chip c4">Jetpack Compose</div>
+      <div><h3>SAKSHAR DEVGON</h3><p>Android · React Native · Full-Stack</p></div>
+    </div>
+    <p class="note">Moving perspective grid, shimmering name, floating glass chips. Exported as an animated SVG.</p>
+  </div>
+
+  <div class="concept">
+    <div class="label"><span class="num">2</span><h2>3D phone mockups of your apps</h2></div>
+    <div class="frame phones">
+      <div class="phone p1"><div class="notch"></div><div class="bar" style="width:60%"></div>
+        <div class="blk" style="background:linear-gradient(135deg,#58a6ff,#1f6feb)"></div><div class="blk" style="background:#21262d"></div><div class="blk" style="background:#21262d"></div></div>
+      <div class="phone p2"><div class="notch"></div><div class="bar" style="width:70%;background:#39ff14"></div>
+        <div class="blk" style="height:110px;background:linear-gradient(135deg,#39ff14,#0a7a00)"></div>
+        <span class="pill" style="background:#21262d"></span><span class="pill" style="background:#21262d"></span>
+        <div class="blk" style="background:#21262d"></div><div class="blk" style="background:#21262d"></div></div>
+      <div class="phone p3"><div class="notch"></div><div class="bar" style="width:50%"></div>
+        <div class="blk" style="background:linear-gradient(135deg,#a371f7,#6e40c9)"></div><div class="blk" style="background:#21262d"></div><div class="blk" style="background:#21262d"></div></div>
+    </div>
+    <p class="note">Swap the placeholders for real screenshots of Rideshare, Kribb and your inspection app.</p>
+  </div>
+
+  <div class="concept">
+    <div class="label"><span class="num">3</span><h2>Orbiting tech stack</h2></div>
+    <div class="frame orbit">
+      <div class="core">DEV</div>
+      <div class="ring r1"><span class="it t" style="color:#7f52ff">Kotlin</span><span class="it b" style="color:#ed8b00">Java</span></div>
+      <div class="ring r2"><span class="it l" style="color:#61dafb">React</span><span class="it rr" style="color:#6db33f">Spring</span><span class="it t" style="color:#3ecf8e">Supabase</span></div>
+      <div class="ring r3"><span class="it t" style="color:#336791">PostgreSQL</span><span class="it b" style="color:#ffca28">Firebase</span><span class="it l" style="color:#f05138">Swift</span><span class="it rr" style="color:#3178c6">TypeScript</span></div>
+    </div>
+    <p class="note">Built here with CSS. For the README I'd re-create it as an animated SVG so it plays inside an image.</p>
+  </div>
+
+  <div class="concept">
+    <div class="label"><span class="num">4</span><h2>Neofetch-style terminal card</h2></div>
+    <div class="frame nf">
+<pre>   ▄▄▄▄▄▄▄▄▄
+  ██▀▀▀▀▀▀██
+  ██ ▄▄▄▄ ██
+  ██ ▀▀▀▀ ██
+  ██▄▄▄▄▄▄██
+   ▀▀▀██▀▀▀
+      ██
+     ▀▀▀▀</pre>
+      <div class="rows">
+        <div><span class="k">sakshar</span>@<span class="k">github</span></div>
+        <div>────────────────────</div>
+        <div><span class="k">Role</span>: <span class="v">App Developer, EnergXIQ</span></div>
+        <div><span class="k">Mobile</span>: <span class="v">Kotlin, React Native</span></div>
+        <div><span class="k">Backend</span>: <span class="v">Spring Boot, Postgres</span></div>
+        <div><span class="k">Learning</span>: <span class="v">iOS, Xcode, TestFlight</span></div>
+        <div><span class="k">Solved</span>: <span class="v">200+ DSA problems</span></div>
+        <div><span class="k">Shell</span>: <span class="v">coffee &gt; code</span><span class="cur"></span></div>
+      </div>
+    </div>
+    <p class="note">An Action can refresh live numbers (repos, commits, stars) into the SVG every day.</p>
+  </div>
+
+  <div class="concept">
+    <div class="label"><span class="num">5</span><h2>3D contribution skyline</h2></div>
+    <div class="frame sky"><svg id="s" width="760" height="360" viewBox="0 0 760 360"></svg></div>
+    <p class="note">The real one comes from the github-profile-3d-contrib Action, built from your actual commit data. This one uses random sample data.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  const svg=document.getElementById('s'),N=16,M=10,w=22,h=11;
+  let out='',seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+  for(let i=0;i<N;i++)for(let j=M-1;j>=0;j--){
+    const v=rnd(),H=v>.35?Math.round(v*85):4;
+    const x=380+(i-j)*w,y=120+(i+j)*h+40;
+    const t=`${x},${y-H} ${x+w},${y-H+h} ${x},${y-H+2*h} ${x-w},${y-H+h}`;
+    const l=`${x-w},${y-H+h} ${x},${y-H+2*h} ${x},${y+2*h} ${x-w},${y+h}`;
+    const r=`${x+w},${y-H+h} ${x},${y-H+2*h} ${x},${y+2*h} ${x+w},${y+h}`;
+    const a=Math.min(1,.25+v);
+    out+=`<polygon points="${l}" fill="rgba(25,140,10,${a})"/><polygon points="${r}" fill="rgba(15,100,8,${a})"/><polygon points="${t}" fill="rgba(57,255,20,${a})"/>`;
+  }
+  svg.innerHTML=out;
+})();
+</script>
+</body>
+</html>

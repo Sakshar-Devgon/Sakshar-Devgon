@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Sakshar's technology orbit</title>
+  <desc id="desc">Mobile, backend, and data technologies orbiting a central app developer badge.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1020"/>
+      <stop offset=".55" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#17122d"/>
+    </linearGradient>
+    <radialGradient id="core" cx=".3" cy=".25" r=".8">
+      <stop stop-color="#8bff6b"/>
+      <stop offset="1" stop-color="#168a52"/>
+    </radialGradient>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <circle cx="600" cy="180" r="230" fill="#39ff14" opacity=".025"/>
+  <text x="62" y="57" fill="#39ff14" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="3">TOOLS I BUILD WITH</text>
+  <text x="62" y="84" fill="#8b949e" font-family="Arial, Helvetica, sans-serif" font-size="14">A cross-section of mobile, backend, and data work</text>
+
+  <ellipse cx="600" cy="200" rx="420" ry="92" fill="none" stroke="#ffffff" stroke-opacity=".10" stroke-dasharray="3 8" transform="rotate(-7 600 200)"/>
+  <ellipse cx="600" cy="200" rx="310" ry="66" fill="none" stroke="#a371f7" stroke-opacity=".18" stroke-dasharray="2 7" transform="rotate(8 600 200)"/>
+  <ellipse cx="600" cy="200" rx="205" ry="44" fill="none" stroke="#39ff14" stroke-opacity=".18" stroke-dasharray="3 7" transform="rotate(-5 600 200)"/>
+
+  <g filter="url(#softGlow)">
+    <circle cx="600" cy="200" r="48" fill="url(#core)"/>
+    <circle cx="600" cy="200" r="57" fill="none" stroke="#39ff14" stroke-opacity=".24"/>
+  </g>
+  <text x="600" y="196" fill="#06100a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="2">SAKSHAR</text>
+  <text x="600" y="216" fill="#06100a" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="1">APP DEV</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    <g transform="translate(255 145)">
+      <rect width="126" height="38" rx="19" fill="#151c27" stroke="#7f52ff"/>
+      <circle cx="18" cy="19" r="4" fill="#b69aff"/><text x="73" y="24" fill="#e6edf3">Kotlin</text>
+    </g>
+    <g transform="translate(416 103)">
+      <rect width="120" height="38" rx="19" fill="#151c27" stroke="#ed8b00"/>
+      <circle cx="18" cy="19" r="4" fill="#ed8b00"/><text x="71" y="24" fill="#e6edf3">Java</text>
+    </g>
+    <g transform="translate(656 105)">
+      <rect width="148" height="38" rx="19" fill="#151c27" stroke="#61dafb"/>
+      <circle cx="18" cy="19" r="4" fill="#61dafb"/><text x="87" y="24" fill="#e6edf3">React Native</text>
+    </g>
+    <g transform="translate(854 151)">
+      <rect width="145" height="38" rx="19" fill="#151c27" stroke="#6db33f"/>
+      <circle cx="18" cy="19" r="4" fill="#6db33f"/><text x="86" y="24" fill="#e6edf3">Spring Boot</text>
+    </g>
+    <g transform="translate(311 232)">
+      <rect width="144" height="38" rx="19" fill="#151c27" stroke="#336791"/>
+      <circle cx="18" cy="19" r="4" fill="#58a6ff"/><text x="86" y="24" fill="#e6edf3">PostgreSQL</text>
+    </g>
+    <g transform="translate(504 278)">
+      <rect width="126" height="38" rx="19" fill="#151c27" stroke="#3ecf8e"/>
+      <circle cx="18" cy="19" r="4" fill="#3ecf8e"/><text x="75" y="24" fill="#e6edf3">Supabase</text>
+    </g>
+    <g transform="translate(698 232)">
+      <rect width="133" height="38" rx="19" fill="#151c27" stroke="#f1c40f"/>
+      <circle cx="18" cy="19" r="4" fill="#f1c40f"/><text x="78" y="24" fill="#e6edf3">Firebase</text>
+    </g>
+    <g transform="translate(540 75)">
+      <rect width="126" height="38" rx="19" fill="#151c27" stroke="#3178c6"/>
+      <circle cx="18" cy="19" r="4" fill="#3178c6"/><text x="75" y="24" fill="#e6edf3">TypeScript</text>
+    </g>
+  </g>
+
+  <g fill="#39ff14">
+    <circle cx="193" cy="197" r="2"/><circle cx="1007" cy="199" r="2"/>
+    <circle cx="600" cy="315" r="2"/><circle cx="599" cy="92" r="2"/>
+  </g>
+</svg>
