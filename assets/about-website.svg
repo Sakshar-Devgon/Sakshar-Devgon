@@ -10,7 +10,7 @@
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="350" rx="18" fill="url(#bg)" stroke="#166534" stroke-opacity="0.45"/>
+  <rect width="1200" height="350" fill="#020403"/>
 
   <!-- Left: Neofetch Terminal Panel -->
   <rect x="24" y="24" width="660" height="302" rx="14" fill="#030705" stroke="#14532d" stroke-opacity="0.7"/>

@@ -10,7 +10,7 @@
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="320" rx="18" fill="url(#bg)" stroke="#166534" stroke-opacity="0.45"/>
+  <rect width="1200" height="320" fill="#020403"/>
 
   <!-- Section Header -->
   <text x="40" y="40" fill="#4ade80" font-family="'Fira Code',monospace" font-size="12" font-weight="700" letter-spacing="3">// EXPERIENCE TIMELINE</text>

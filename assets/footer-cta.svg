@@ -12,7 +12,7 @@
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="180" rx="18" fill="url(#bg)" stroke="#166534" stroke-opacity="0.5"/>
+  <rect width="1200" height="180" fill="#020403"/>
 
   <!-- Animated sine-like cyber waves -->
   <path d="M 0 130 Q 150 90 300 130 T 600 130 T 900 130 T 1200 130" fill="none" stroke="url(#waveG)" stroke-width="2">

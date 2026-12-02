@@ -14,7 +14,7 @@
       <rect width="1200" height="114" fill="url(#edgeFade)"/>
     </mask>
   </defs>
-  <rect width="1200" height="114" rx="14" fill="url(#dockBg)" stroke="#166534" stroke-opacity="0.45"/>
+  <rect width="1200" height="114" fill="#020403"/>
   <g mask="url(#fadeMask)">
     <g>
       <animateTransform attributeName="transform" type="translate" from="0 0" to="-1435.2 0" dur="28s" repeatCount="indefinite"/>

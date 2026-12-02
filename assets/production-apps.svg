@@ -17,7 +17,7 @@
   </defs>
 
   <!-- Outer Dark Container -->
-  <rect width="1200" height="620" rx="18" fill="url(#bg)" stroke="#166534" stroke-opacity="0.45"/>
+  <rect width="1200" height="620" fill="#020403"/>
 
   <!-- Animated Header Row -->
   <g transform="translate(32 22)">
