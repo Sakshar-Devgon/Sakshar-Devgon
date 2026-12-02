@@ -1,81 +1,158 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
-  <title id="title">CMS Business and Q-Inspect app showcase</title>
-  <desc id="desc">Two polished mobile dashboard mockups, one for solar plant analytics and one for project quality inspections.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">3D Mobile App Showcase — CMS Business, Q-Inspect, and Rideshare</title>
+  <desc id="desc">Three 3D-layered animated mobile screens in a black and code-green terminal aesthetic.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#0b1020"/>
-      <stop offset=".55" stop-color="#11172a"/>
-      <stop offset="1" stop-color="#17122d"/>
+      <stop offset="0" stop-color="#020403"/>
+      <stop offset="0.5" stop-color="#060b08"/>
+      <stop offset="1" stop-color="#030705"/>
     </linearGradient>
-    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#39ff14"/>
-      <stop offset="1" stop-color="#00a884"/>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1810"/>
+      <stop offset="1" stop-color="#050a07"/>
     </linearGradient>
-    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#bd8cff"/>
-      <stop offset="1" stop-color="#6e40c9"/>
+    <linearGradient id="greenLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#16a34a"/>
+      <stop offset="1" stop-color="#4ade80"/>
     </linearGradient>
-    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
-      <stop stop-color="#39ff14" stop-opacity=".16"/>
-      <stop offset="1" stop-color="#39ff14" stop-opacity="0"/>
+    <radialGradient id="centerGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx=".5" cy=".5" r=".5">
-      <stop stop-color="#a371f7" stop-opacity=".2"/>
-      <stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
-    </radialGradient>
+    <filter id="shadow3d" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.85"/>
+    </filter>
+    <filter id="heroGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#22c55e" flood-opacity="0.16"/>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#22c55e" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="470" rx="22" fill="url(#bg)"/>
-  <circle cx="345" cy="210" r="290" fill="url(#glow)"/>
-  <circle cx="850" cy="205" r="310" fill="url(#glow2)"/>
-  <path d="M0 348h1200" stroke="#fff" stroke-opacity=".06"/>
 
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="74" y="82" fill="#39ff14" font-size="12" font-weight="700" letter-spacing="3">SHIPPED TO PRODUCTION</text>
-    <text x="74" y="119" fill="#e6edf3" font-size="29" font-weight="700">Mobile tools for real-world work</text>
-    <text x="74" y="149" fill="#8b949e" font-size="15">Solar performance. Project quality. Built for the field.</text>
+  <!-- Background -->
+  <rect width="1200" height="480" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="480" rx="18" fill="url(#grid)"/>
+  <circle cx="600" cy="255" r="320" fill="url(#centerGlow)"/>
 
-    <g transform="translate(145 178)">
-      <rect x="0" y="0" width="270" height="225" rx="30" fill="#06090f" stroke="#3ddc84" stroke-opacity=".75" stroke-width="2"/>
-      <rect x="102" y="10" width="66" height="6" rx="3" fill="#30363d"/>
-      <text x="24" y="47" fill="#e6edf3" font-size="12" font-weight="700" letter-spacing="1">CMS BUSINESS</text>
-      <text x="24" y="76" fill="#8b949e" font-size="10">PLANT OVERVIEW</text>
-      <text x="24" y="108" fill="#e6edf3" font-size="28" font-weight="700">94.8%</text>
-      <text x="136" y="106" fill="#39ff14" font-size="10">↑ 4.2% this month</text>
-      <rect x="24" y="123" width="222" height="66" rx="12" fill="#111a24" stroke="#263542"/>
-      <path d="M38 169 C60 160 68 170 86 150 S112 160 130 140 S159 151 177 132 S206 144 232 130" fill="none" stroke="url(#green)" stroke-width="3" stroke-linecap="round"/>
-      <path d="M38 176 C60 168 68 179 86 158 S112 169 130 148 S159 160 177 141 S206 153 232 139" fill="none" stroke="#39ff14" stroke-opacity=".12" stroke-width="16" stroke-linecap="round"/>
-      <rect x="24" y="198" width="98" height="8" rx="4" fill="#27323c"/>
-      <rect x="24" y="198" width="65" height="8" rx="4" fill="#3ddc84"/>
-      <circle cx="224" cy="202" r="4" fill="#39ff14"/>
+  <!-- Header -->
+  <g font-family="'Fira Code','Courier New',monospace">
+    <text x="64" y="54" fill="#4ade80" font-size="12" font-weight="700" letter-spacing="3">// SHIPPED TO PRODUCTION &amp; SIDE BUILDS</text>
+    <text x="64" y="88" fill="#e6edf3" font-family="'Segoe UI','Inter',Arial,sans-serif" font-size="26" font-weight="700">Mobile apps built for the real world</text>
+  </g>
+
+  <!-- Floor perspective line -->
+  <ellipse cx="600" cy="430" rx="420" ry="18" fill="#22c55e" fill-opacity="0.06"/>
+
+  <!-- LEFT PHONE (3D perspective angled left): CMS BUSINESS -->
+  <g filter="url(#shadow3d)">
+    <g transform="translate(210 138) skewY(5) scale(0.92)">
+      <!-- 3D side bezel depth -->
+      <rect x="-8" y="4" width="228" height="305" rx="28" fill="#0d1f14"/>
+      <rect x="0" y="0" width="228" height="305" rx="28" fill="#050907" stroke="#22c55e" stroke-opacity="0.55" stroke-width="2"/>
+      <rect x="86" y="10" width="56" height="5" rx="2.5" fill="#1f2937"/>
+
+      <text x="20" y="42" fill="#86efac" font-family="'Fira Code',monospace" font-size="11" font-weight="700" letter-spacing="1">CMS BUSINESS</text>
+      <text x="20" y="64" fill="#6b7280" font-family="'Fira Code',monospace" font-size="9">PLANT PERFORMANCE</text>
+      <text x="20" y="94" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="26" font-weight="800">94.8%</text>
+      <text x="112" y="92" fill="#4ade80" font-family="'Fira Code',monospace" font-size="10">▲ 4.2%</text>
+
+      <!-- Live chart box -->
+      <rect x="20" y="108" width="188" height="82" rx="12" fill="url(#cardGrad)" stroke="#166534" stroke-opacity="0.6"/>
+      <path d="M32 166 C52 155 62 168 80 144 S108 156 126 134 S154 148 172 126 S186 134 196 122" fill="none" stroke="url(#greenLine)" stroke-width="3" stroke-linecap="round" stroke-dasharray="220" stroke-dashoffset="0">
+        <animate attributeName="stroke-dashoffset" values="220;0;0" dur="4s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="196" cy="122" r="4" fill="#4ade80">
+        <animate attributeName="r" values="3;6;3" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Telemetry rows -->
+      <rect x="20" y="204" width="188" height="24" rx="6" fill="#0b1510"/>
+      <text x="30" y="220" fill="#9ca3af" font-family="'Fira Code',monospace" font-size="9">YIELD</text>
+      <text x="196" y="220" fill="#4ade80" font-family="'Fira Code',monospace" font-size="9" text-anchor="end">18.4 MWh</text>
+
+      <rect x="20" y="236" width="188" height="24" rx="6" fill="#0b1510"/>
+      <text x="30" y="252" fill="#9ca3af" font-family="'Fira Code',monospace" font-size="9">PORTFOLIO</text>
+      <text x="196" y="252" fill="#86efac" font-family="'Fira Code',monospace" font-size="9" text-anchor="end">ONLINE</text>
+
+      <!-- Bottom bar -->
+      <rect x="20" y="274" width="188" height="10" rx="5" fill="#111f16"/>
+      <rect x="20" y="274" width="132" height="10" rx="5" fill="#22c55e"/>
     </g>
-    <text x="280" y="424" fill="#e6edf3" font-size="15" font-weight="700" text-anchor="middle">CMS BUSINESS</text>
-    <text x="280" y="443" fill="#8b949e" font-size="11" text-anchor="middle">LIVE SOLAR INTELLIGENCE</text>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="6s" repeatCount="indefinite"/>
+  </g>
 
-    <g transform="translate(785 178)">
-      <rect x="0" y="0" width="270" height="225" rx="30" fill="#06090f" stroke="#a371f7" stroke-opacity=".85" stroke-width="2"/>
-      <rect x="102" y="10" width="66" height="6" rx="3" fill="#30363d"/>
-      <text x="24" y="47" fill="#e6edf3" font-size="12" font-weight="700" letter-spacing="1">Q-INSPECT</text>
-      <text x="24" y="76" fill="#8b949e" font-size="10">INSPECTION SUMMARY</text>
-      <rect x="24" y="91" width="222" height="50" rx="12" fill="#171526" stroke="#342b4c"/>
-      <circle cx="50" cy="116" r="13" fill="none" stroke="#39344a" stroke-width="5"/>
-      <path d="M50 103 A13 13 0 1 1 39 123" fill="none" stroke="url(#purple)" stroke-width="5" stroke-linecap="round"/>
-      <text x="74" y="113" fill="#e6edf3" font-size="12" font-weight="700">MQAP progress</text>
-      <text x="74" y="129" fill="#a371f7" font-size="10">82% complete</text>
-      <rect x="24" y="151" width="222" height="36" rx="10" fill="#11151d"/>
-      <circle cx="43" cy="169" r="6" fill="#39ff14"/>
-      <text x="58" y="173" fill="#c9d1d9" font-size="10">Material inspection</text>
-      <text x="226" y="173" fill="#39ff14" font-size="10" text-anchor="end">PASSED</text>
-      <rect x="24" y="196" width="222" height="16" rx="8" fill="url(#purple)" fill-opacity=".85"/>
-      <text x="135" y="207" fill="#fff" font-size="8" font-weight="700" text-anchor="middle" letter-spacing="1">VIEW INSPECTION</text>
-    </g>
-    <text x="920" y="424" fill="#e6edf3" font-size="15" font-weight="700" text-anchor="middle">Q-INSPECT</text>
-    <text x="920" y="443" fill="#8b949e" font-size="11" text-anchor="middle">QUALITY BUILT INTO EVERY STEP</text>
+  <!-- RIGHT PHONE (3D perspective angled right): RIDESHARE / WAGENX -->
+  <g filter="url(#shadow3d)">
+    <g transform="translate(778 156) skewY(-5) scale(0.92)">
+      <!-- 3D side bezel depth -->
+      <rect x="8" y="4" width="228" height="305" rx="28" fill="#0d1f14"/>
+      <rect x="0" y="0" width="228" height="305" rx="28" fill="#050907" stroke="#10b981" stroke-opacity="0.55" stroke-width="2"/>
+      <rect x="86" y="10" width="56" height="5" rx="2.5" fill="#1f2937"/>
 
-    <g transform="translate(542 246)">
-      <circle cx="58" cy="58" r="58" fill="#101620" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M28 58h60M58 28v60" stroke="#fff" stroke-opacity=".12" stroke-width="1"/>
-      <path d="M42 60l11 11 22-25" fill="none" stroke="#39ff14" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="58" cy="58" r="68" fill="none" stroke="#39ff14" stroke-opacity=".12" stroke-dasharray="3 8"/>
+      <text x="20" y="42" fill="#6ee7b7" font-family="'Fira Code',monospace" font-size="11" font-weight="700" letter-spacing="1">RIDESHARE</text>
+      <text x="20" y="64" fill="#6b7280" font-family="'Fira Code',monospace" font-size="9">LIVE ROUTE &amp; FARE</text>
+
+      <!-- Map / route box -->
+      <rect x="20" y="78" width="188" height="104" rx="12" fill="url(#cardGrad)" stroke="#065f46" stroke-opacity="0.7"/>
+      <path d="M40 156 Q80 105 118 132 T188 100" fill="none" stroke="#166534" stroke-width="2.5" stroke-dasharray="4 4"/>
+      <path d="M40 156 Q80 105 118 132 T188 100" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="180" stroke-dashoffset="180">
+        <animate attributeName="stroke-dashoffset" values="180;0;180" dur="4.5s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="40" cy="156" r="5" fill="#22c55e"/>
+      <circle cx="188" cy="100" r="5" fill="#4ade80">
+        <animate attributeName="r" values="4;7;4" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Info chips -->
+      <rect x="20" y="196" width="188" height="28" rx="8" fill="#0b1510"/>
+      <text x="32" y="214" fill="#d1d5db" font-family="'Fira Code',monospace" font-size="9.5">Kotlin · Compose</text>
+      <text x="196" y="214" fill="#34d399" font-family="'Fira Code',monospace" font-size="9.5" text-anchor="end">ETA 6m</text>
+
+      <rect x="20" y="232" width="188" height="28" rx="8" fill="#0b1510"/>
+      <text x="32" y="250" fill="#d1d5db" font-family="'Fira Code',monospace" font-size="9.5">Safety Match</text>
+      <text x="196" y="250" fill="#4ade80" font-family="'Fira Code',monospace" font-size="9.5" text-anchor="end">ACTIVE</text>
+
+      <rect x="20" y="270" width="188" height="22" rx="11" fill="#059669"/>
+      <text x="114" y="284" fill="#020403" font-family="'Fira Code',monospace" font-size="9" font-weight="700" text-anchor="middle">START RIDE</text>
     </g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="6.5s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- CENTER HERO PHONE (Foreground, elevated): Q-INSPECT -->
+  <g filter="url(#heroGlow)">
+    <g transform="translate(475 106)">
+      <rect x="0" y="0" width="250" height="340" rx="32" fill="#040806" stroke="#4ade80" stroke-opacity="0.85" stroke-width="2.5"/>
+      <rect x="92" y="12" width="66" height="6" rx="3" fill="#1f2937"/>
+
+      <text x="24" y="48" fill="#4ade80" font-family="'Fira Code',monospace" font-size="13" font-weight="700" letter-spacing="1.2">Q-INSPECT</text>
+      <text x="226" y="48" fill="#22c55e" font-family="'Fira Code',monospace" font-size="9" text-anchor="end">● PROD</text>
+      <text x="24" y="68" fill="#6b7280" font-family="'Fira Code',monospace" font-size="10">SOLAR QUALITY OPS</text>
+
+      <!-- Animated MQAP progress ring card -->
+      <rect x="24" y="84" width="202" height="86" rx="14" fill="url(#cardGrad)" stroke="#22c55e" stroke-opacity="0.45"/>
+      <circle cx="64" cy="127" r="24" fill="none" stroke="#14532d" stroke-width="6"/>
+      <circle cx="64" cy="127" r="24" fill="none" stroke="#4ade80" stroke-width="6" stroke-linecap="round" stroke-dasharray="151" stroke-dashoffset="151" transform="rotate(-90 64 127)">
+        <animate attributeName="stroke-dashoffset" values="151;28;151" dur="4.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="102" y="121" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="700">MQAP Progress</text>
+      <text x="102" y="140" fill="#4ade80" font-family="'Fira Code',monospace" font-size="11">82% Verified</text>
+
+      <!-- Inspection checklist items -->
+      <rect x="24" y="182" width="202" height="36" rx="10" fill="#0b1510" stroke="#166534" stroke-opacity="0.4"/>
+      <circle cx="44" cy="200" r="6" fill="#22c55e"/>
+      <text x="58" y="204" fill="#d1d5db" font-family="'Fira Code',monospace" font-size="10.5">Material Check</text>
+      <text x="212" y="204" fill="#4ade80" font-family="'Fira Code',monospace" font-size="10" text-anchor="end">PASS</text>
+
+      <rect x="24" y="226" width="202" height="36" rx="10" fill="#0b1510" stroke="#166534" stroke-opacity="0.4"/>
+      <circle cx="44" cy="244" r="6" fill="#10b981"/>
+      <text x="58" y="248" fill="#d1d5db" font-family="'Fira Code',monospace" font-size="10.5">NCR Tracking</text>
+      <text x="212" y="248" fill="#6ee7b7" font-family="'Fira Code',monospace" font-size="10" text-anchor="end">SYNCED</text>
+
+      <!-- CTA Button -->
+      <rect x="24" y="278" width="202" height="34" rx="12" fill="#22c55e"/>
+      <text x="125" y="299" fill="#020403" font-family="'Fira Code',monospace" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="1">VIEW INSPECTION</text>
+    </g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="5.5s" repeatCount="indefinite"/>
   </g>
 </svg>
