@@ -1,52 +1,98 @@
-# 💫 About Me:
+<div align="center">
+  <img src="./banner.svg" width="100%" alt="Sakshar Devgon, Mobile Engineer"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+  <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS"/>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+  <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <br/><br/>
 
-<div style="display: flex; align-items: center; justify-content: space-between;">
-  <div style="flex: 1; padding-right: 10px;">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=39FF14&background=00000000&center=false&vCenter=true&width=500&height=90&lines=Building+better+with+every+line.+%F0%9F%9A%80;Android+%7C+React+Native+%7C+Exploring+iOS+%F0%9F%93%B1;Spring+Boot+%2B+PostgreSQL+%2B+Dynamic+APIs+%E2%9A%99%EF%B8%8F;Fun+fact%3A+I+speak+fluent+Java+and+Kotlin!+%E2%98%95" alt="Typing SVG" />
-  </div>
-  <div style="flex: 0.4;">
-    <img src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.gif" alt="Minimalist Coding" style="border-radius: 10px; width: 150px; height: auto;"/>
-  </div>
+  <a href="https://sakshardevgon.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-39FF14?style=flat-square&logo=vercel&logoColor=black" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/sakshar-devgon-029568250/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:Sakshardevgon08@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Sakshar-Devgon&label=PROFILE+VIEWS&color=39FF14&style=flat-square&labelColor=0d1117" alt="Profile views"/>
 </div>
 
-- 📱 Android Developer — Kotlin, Jetpack, native app architecture
-- 🌉 Cross-platform mobile with **React Native (CLI & Expo)**, wired to dynamic APIs
-- 🔧 Backend with **Spring Boot** + **PostgreSQL**
-- 🖥️ Frontend with **React.js**
-- 🍎 Currently exploring **iOS development**
+<br/>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakshar-devgon-029568250/) 
+```text
+$ whoami
+sakshar_devgon · App Developer @ EnergXIQ (Jakson Green)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) 
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![React Native](https://img.shields.io/badge/react%20native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=%23D04A37) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) 
-![ShadCN](https://img.shields.io/badge/ShadCN-%23888888.svg?style=for-the-badge&logo=shadcn&logoColor=white)
-![Clerk](https://img.shields.io/badge/clerk-%236C2E91.svg?style=for-the-badge&logo=clerk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/springboot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23336791.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Android](https://img.shields.io/badge/android-%2335495e.svg?style=for-the-badge&logo=android&logoColor=%23a4c639)
-![Swift](https://img.shields.io/badge/swift-%23F05138.svg?style=for-the-badge&logo=swift&logoColor=white)
-![iOS (Exploring)](https://img.shields.io/badge/ios-learning-999999?style=for-the-badge&logo=apple&logoColor=white)
+$ ls ~/shipped
+CMS-Business/   Q-Inspect/   WAGENX/   Rideshare/   Kribb/
 
-## 🏆 Holopin Badges (Hacktober Fest)
-[![An image of @sakshardevgon's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/sakshardevgon)](https://holopin.io/@sakshardevgon)
-[![](https://komarev.com/ghpvc/?username=Sakshar-Devgon&label=Profile+Views&color=39FF14&style=flat-square)](https://github.com/Sakshar-Devgon)
+$ cat ~/now.txt
+building  : production React Native apps for solar + quality ops
+learning  : iOS release pipeline (Xcode, code signing, TestFlight)
+```
 
-# 💬 Random Coding Quote:
+## ⚡ What I do
+
+I build mobile apps that people use at work, along with the backends behind them. I work with React Native CLI, secure authentication, and REST APIs, and explore native Kotlin + Jetpack Compose and full-stack Spring Boot projects in my own time. I'm also growing my iOS development and release experience.
+
+## 📲 Production apps
+
+| App | What it does | Built with |
+| --- | --- | --- |
+| **CMS Business** | Solar asset monitoring with real-time performance, loss analytics, and revenue intelligence across a plant portfolio. | React Native, REST APIs, data visualization |
+| **Q-Inspect** | Quality management for solar projects, including MQAP tracking, material inspection, supplier quality control, and NCR tracking. | React Native, Keycloak, MMKV |
+
+## 🧰 Tech arsenal
+
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Coding Quote" />
+  <img src="https://skillicons.dev/icons?i=kotlin,java,ts,js,c&theme=dark" alt="Kotlin, Java, TypeScript, JavaScript, and C"/><br/>
+  <img src="https://skillicons.dev/icons?i=androidstudio,react,expo,xcode,firebase&theme=dark" alt="Android Studio, React, Expo, Xcode, and Firebase"/><br/>
+  <img src="https://skillicons.dev/icons?i=spring,postgres,supabase,docker,tailwind,git&theme=dark" alt="Spring, PostgreSQL, Supabase, Docker, Tailwind CSS, and Git"/>
+</div>
+
+<details>
+  <summary><b>Full skill breakdown</b></summary>
+  <br/>
+
+  | Area | Skills |
+  | --- | --- |
+  | **Languages** | Kotlin, Java, TypeScript, JavaScript, C, SQL |
+  | **Mobile** | Android, Jetpack Compose, React Native CLI, React Native (Expo), iOS SDK, Xcode |
+  | **iOS release** | CocoaPods, Swift Package Manager, code signing, TestFlight, App Store Connect |
+  | **Backend & cloud** | Spring Boot, PostgreSQL, Firebase, Supabase, REST APIs, Docker |
+  | **Auth** | Keycloak, Clerk, Firebase Auth, JWT, RBAC, Row-Level Security |
+  | **Core CS** | Data structures and algorithms, OOP, DBMS, operating systems |
+</details>
+
+## 🚀 Side projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[WAGENX](https://sakshardevgon.vercel.app/)** | Automotive customization and booking platform with a 60 FPS WebGL 3D car configurator, RBAC admin dashboard, AI chatbot, and companion mobile app. | React 18, TypeScript, Three.js, Spring Boot, PostgreSQL, Docker |
+| **Rideshare** | Android ride-sharing app with live routes, fare calculation, and women-only matching. | Kotlin, Jetpack Compose, Firebase |
+| **Kribb** | Real estate app with multi-filter search, OTP-based MFA, and row-level security. | React Native (Expo), Supabase, Clerk |
+| **Devgon Ayurvedic** | E-commerce platform with a catalog, checkout, and admin panel. | React, Tailwind CSS, Firebase |
+
+## 💼 Experience
+
+**App Developer** · EnergXIQ (Jakson Green) · Aug 2026–present<br/>
+React Native CLI, Keycloak + MMKV authentication, REST API integration, and plant-level data visualization.
+
+**App Developer Intern** · EnergXIQ (Jakson Green) · Sep 2025–Dec 2025<br/>
+Modular React Native apps, API handling, token and session management, and encrypted storage.
+
+## 🏆 Highlights
+
+- Top 5 of 25 teams at **Hackforge 2025**: prototyped live maps and a Stripe feature in 12 hours.
+- **Hacktoberfest 2024** open-source contributor.
+- 200+ problems solved on LeetCode and GeeksforGeeks.
+
+## 📊 Activity
+
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Sakshar-Devgon&show_icons=true&theme=transparent&hide_border=true&title_color=39FF14&text_color=8b949e&icon_color=39FF14" alt="GitHub stats"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakshar-Devgon&layout=compact&theme=transparent&hide_border=true&title_color=39FF14&text_color=8b949e" alt="Most used languages"/>
+  <br/><br/>
+
+  <a href="https://sakshardevgon.vercel.app"><img src="https://img.shields.io/badge/Let's_build_something_great-39FF14?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Let's build something great"/></a>
 </div>

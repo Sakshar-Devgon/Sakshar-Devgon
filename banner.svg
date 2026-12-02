@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Sakshar Devgon, Mobile Engineer: Android, iOS, React Native, Spring Boot">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060912"/>
+      <stop offset="0.6" stop-color="#120d33"/>
+      <stop offset="1" stop-color="#07151d"/>
+    </linearGradient>
+    <linearGradient id="nameG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#39ff14"/>
+      <stop offset="1" stop-color="#ffffff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1" to="1" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="name2G" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="1" to="-1" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="gA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3ddc84"/><stop offset="1" stop-color="#0a6b3a"/>
+    </linearGradient>
+    <linearGradient id="gB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b1d8a"/>
+    </linearGradient>
+    <radialGradient id="glowP" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.5"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowG" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#39ff14" stop-opacity="0.3"/><stop offset="1" stop-color="#39ff14" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#dots)"/>
+
+  <!-- glows -->
+  <circle cx="930" cy="210" r="230" fill="url(#glowP)">
+    <animate attributeName="r" values="210;260;210" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1120" cy="380" r="200" fill="url(#glowG)">
+    <animate attributeName="r" values="180;230;180" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- orbit ring + dot -->
+  <ellipse cx="915" cy="210" rx="250" ry="70" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-dasharray="4 8" transform="rotate(-18 915 210)"/>
+  <g>
+    <circle cx="1165" cy="210" r="6" fill="#39ff14" transform="rotate(-18 915 210)"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 915 210" to="360 915 210" dur="14s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- LEFT: text -->
+  <text x="70" y="96" font-family="'Fira Code','Courier New',monospace" font-size="15" letter-spacing="7" fill="#39ff14">MOBILE ENGINEER</text>
+  <rect x="70" y="108" width="60" height="3" rx="2" fill="#39ff14">
+    <animate attributeName="width" values="30;110;30" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="66" y="192" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="3" fill="url(#nameG)">SAKSHAR</text>
+  <text x="66" y="274" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="3" fill="url(#name2G)">DEVGON</text>
+
+  <text x="70" y="318" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" letter-spacing="1.5" fill="#c9d1d9">Android  ·  iOS  ·  React Native  ·  Spring Boot</text>
+
+  <!-- pills -->
+  <g font-family="'Fira Code','Courier New',monospace" font-size="12.5" font-weight="700" letter-spacing="1.5" text-anchor="middle">
+    <rect x="70" y="340" width="150" height="28" rx="14" fill="#3ddc84" fill-opacity="0.12" stroke="#3ddc84"/>
+    <text x="145" y="359" fill="#3ddc84">JETPACK COMPOSE</text>
+    <rect x="232" y="340" width="86" height="28" rx="14" fill="#8b5cf6" fill-opacity="0.15" stroke="#a78bfa"/>
+    <text x="275" y="359" fill="#c4b5fd">KOTLIN</text>
+    <rect x="330" y="340" width="82" height="28" rx="14" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff"/>
+    <text x="371" y="359" fill="#79b8ff">XCODE</text>
+    <rect x="424" y="340" width="130" height="28" rx="14" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.5"/>
+    <text x="489" y="359" fill="#ffffff">EXPO + CLI</text>
+  </g>
+
+  <text x="70" y="400" font-family="'Fira Code','Courier New',monospace" font-size="13" fill="#8b949e">
+    &gt; production apps @ EnergXIQ (Jakson Green)<tspan fill="#39ff14">_</tspan>
+    <animate attributeName="opacity" values="1;0.6;1" dur="2.5s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- RIGHT: floating phones -->
+  <!-- phone A -->
+  <g>
+    <g transform="rotate(-8 855 215)">
+      <rect x="780" y="70" width="150" height="290" rx="26" fill="#0b0f14" stroke="#3ddc84" stroke-opacity="0.7" stroke-width="2"/>
+      <rect x="835" y="80" width="40" height="5" rx="2.5" fill="#2d333b"/>
+      <rect x="796" y="100" width="80" height="8" rx="4" fill="#3ddc84"/>
+      <rect x="796" y="122" width="118" height="84" rx="12" fill="url(#gA)"/>
+      <g fill="#ffffff" fill-opacity="0.85">
+        <rect x="810" y="170" width="12" height="24" rx="3"><animate attributeName="height" values="24;40;24" dur="3s" repeatCount="indefinite"/><animate attributeName="y" values="170;154;170" dur="3s" repeatCount="indefinite"/></rect>
+        <rect x="830" y="160" width="12" height="34" rx="3"><animate attributeName="height" values="34;18;34" dur="2.6s" repeatCount="indefinite"/><animate attributeName="y" values="160;176;160" dur="2.6s" repeatCount="indefinite"/></rect>
+        <rect x="850" y="150" width="12" height="44" rx="3"><animate attributeName="height" values="44;28;44" dur="3.4s" repeatCount="indefinite"/><animate attributeName="y" values="150;166;150" dur="3.4s" repeatCount="indefinite"/></rect>
+        <rect x="870" y="165" width="12" height="29" rx="3"><animate attributeName="height" values="29;42;29" dur="2.9s" repeatCount="indefinite"/><animate attributeName="y" values="165;152;165" dur="2.9s" repeatCount="indefinite"/></rect>
+        <rect x="890" y="140" width="12" height="54" rx="3"><animate attributeName="height" values="54;36;54" dur="3.2s" repeatCount="indefinite"/><animate attributeName="y" values="140;158;140" dur="3.2s" repeatCount="indefinite"/></rect>
+      </g>
+      <rect x="796" y="220" width="118" height="16" rx="8" fill="#21262d"/>
+      <rect x="796" y="244" width="88" height="16" rx="8" fill="#21262d"/>
+      <rect x="796" y="268" width="118" height="16" rx="8" fill="#21262d"/>
+      <circle cx="815" cy="338" r="6" fill="#3ddc84"/><circle cx="855" cy="338" r="6" fill="#30363d"/><circle cx="895" cy="338" r="6" fill="#30363d"/>
+    </g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="6s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- phone B -->
+  <g>
+    <g transform="rotate(7 975 195)">
+      <rect x="900" y="50" width="150" height="290" rx="26" fill="#0b0f14" stroke="#a78bfa" stroke-opacity="0.8" stroke-width="2"/>
+      <rect x="955" y="60" width="40" height="5" rx="2.5" fill="#2d333b"/>
+      <rect x="916" y="80" width="70" height="8" rx="4" fill="#a78bfa"/>
+      <rect x="916" y="102" width="118" height="96" rx="12" fill="url(#gB)"/>
+      <circle cx="975" cy="150" r="30" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="8"/>
+      <circle cx="975" cy="150" r="30" fill="none" stroke="#39ff14" stroke-width="8" stroke-linecap="round" stroke-dasharray="188" stroke-dashoffset="188" transform="rotate(-90 975 150)">
+        <animate attributeName="stroke-dashoffset" values="188;50;188" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="916" y="212" width="118" height="16" rx="8" fill="#21262d"/>
+      <rect x="916" y="236" width="94" height="16" rx="8" fill="#21262d"/>
+      <rect x="916" y="260" width="118" height="16" rx="8" fill="#21262d"/>
+      <rect x="916" y="290" width="118" height="26" rx="13" fill="#8b5cf6"/>
+    </g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="7s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- floating chips -->
+  <g font-family="'Fira Code','Courier New',monospace" font-size="13" fill="#e6edf3" text-anchor="middle">
+    <g>
+      <rect x="1060" y="96" width="112" height="32" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.22"/>
+      <text x="1116" y="117">Spring Boot</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="1050" y="300" width="124" height="32" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.22"/>
+      <text x="1112" y="321">React Native</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="6.5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="650" y="150" width="104" height="32" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.22"/>
+      <text x="702" y="171">Android</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="5.5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="680" y="300" width="84" height="32" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.22"/>
+      <text x="722" y="321">iOS</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -11;0 0" dur="6s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
