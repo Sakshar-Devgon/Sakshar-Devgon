@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" role="img" aria-label="Animated Tech Stack Matrix">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020403"/>
+      <stop offset="1" stop-color="#050b07"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a160e"/>
+      <stop offset="1" stop-color="#040806"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="310" fill="#020403"/>
+
+  <!-- Header + Animated Data Bus Line -->
+  <text x="40" y="34" fill="#4ade80" font-family="'Fira Code',monospace" font-size="12" font-weight="700" letter-spacing="3">// FULL TECH ECOSYSTEM</text>
+  <line x1="250" y1="30" x2="1160" y2="30" stroke="#14532d" stroke-width="1.5"/>
+  <line x1="250" y1="30" x2="1160" y2="30" stroke="#4ade80" stroke-width="2" stroke-dasharray="48 860" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="908;0" dur="3.5s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- 2x2 Animated Category Grid -->
+  <!-- 1. MOBILE & iOS -->
+  <g transform="translate(32 54)">
+    <rect width="560" height="114" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-opacity="0.42"/>
+    <circle cx="536" cy="24" r="4" fill="#4ade80">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="28" fill="#4ade80" font-family="'Fira Code',monospace" font-size="11.5" font-weight="700" letter-spacing="1.5">01 // MOBILE &amp; iOS RELEASE</text>
+    <g font-family="'Fira Code',monospace" font-size="11" fill="#e6edf3">
+      <rect x="20" y="44" width="76" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="58" y="60" text-anchor="middle">Android</text>
+      <rect x="104" y="44" width="52" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="130" y="60" text-anchor="middle">iOS</text>
+      <rect x="164" y="44" width="128" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="228" y="60" text-anchor="middle">React Native CLI</text>
+      <rect x="300" y="44" width="60" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="330" y="60" text-anchor="middle">Expo</text>
+      <rect x="368" y="44" width="68" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="402" y="60" text-anchor="middle">Kotlin</text>
+      <rect x="444" y="44" width="96" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="492" y="60" text-anchor="middle">Compose</text>
+
+      <rect x="20" y="76" width="68" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="54" y="92" fill="#86efac" text-anchor="middle">Xcode</text>
+      <rect x="96" y="76" width="90" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="141" y="92" fill="#86efac" text-anchor="middle">CocoaPods</text>
+      <rect x="194" y="76" width="56" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="222" y="92" fill="#86efac" text-anchor="middle">SPM</text>
+      <rect x="258" y="76" width="98" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="307" y="92" fill="#86efac" text-anchor="middle">TestFlight</text>
+      <rect x="364" y="76" width="144" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="436" y="92" fill="#86efac" text-anchor="middle">App Store Connect</text>
+    </g>
+  </g>
+
+  <!-- 2. LANGUAGES & FRONTEND -->
+  <g transform="translate(608 54)">
+    <rect width="560" height="114" rx="14" fill="url(#cardBg)" stroke="#10b981" stroke-opacity="0.42"/>
+    <circle cx="536" cy="24" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="28" fill="#34d399" font-family="'Fira Code',monospace" font-size="11.5" font-weight="700" letter-spacing="1.5">02 // LANGUAGES &amp; FRONTEND UI</text>
+    <g font-family="'Fira Code',monospace" font-size="11" fill="#e6edf3">
+      <rect x="20" y="44" width="96" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="68" y="60" text-anchor="middle">TypeScript</text>
+      <rect x="124" y="44" width="96" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="172" y="60" text-anchor="middle">JavaScript</text>
+      <rect x="228" y="44" width="58" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="257" y="60" text-anchor="middle">Java</text>
+      <rect x="294" y="44" width="40" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="314" y="60" text-anchor="middle">C</text>
+      <rect x="342" y="44" width="52" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="368" y="60" text-anchor="middle">SQL</text>
+      <rect x="402" y="44" width="82" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="443" y="60" text-anchor="middle">React.js</text>
+
+      <rect x="20" y="76" width="108" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="74" y="92" fill="#6ee7b7" text-anchor="middle">Tailwind CSS</text>
+      <rect x="136" y="76" width="92" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="182" y="92" fill="#6ee7b7" text-anchor="middle">shadcn/ui</text>
+      <rect x="236" y="76" width="84" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="278" y="92" fill="#6ee7b7" text-anchor="middle">Three.js</text>
+      <rect x="328" y="76" width="66" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="361" y="92" fill="#6ee7b7" text-anchor="middle">HTML5</text>
+      <rect x="402" y="76" width="60" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="432" y="92" fill="#6ee7b7" text-anchor="middle">CSS3</text>
+    </g>
+  </g>
+
+  <!-- 3. BACKEND & CLOUD -->
+  <g transform="translate(32 182)">
+    <rect width="560" height="114" rx="14" fill="url(#cardBg)" stroke="#16a34a" stroke-opacity="0.42"/>
+    <circle cx="536" cy="24" r="4" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="28" fill="#22c55e" font-family="'Fira Code',monospace" font-size="11.5" font-weight="700" letter-spacing="1.5">03 // BACKEND, DATABASES &amp; CLOUD</text>
+    <g font-family="'Fira Code',monospace" font-size="11" fill="#e6edf3">
+      <rect x="20" y="44" width="104" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="72" y="60" text-anchor="middle">Spring Boot</text>
+      <rect x="132" y="44" width="86" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="175" y="60" text-anchor="middle">Firebase</text>
+      <rect x="226" y="44" width="86" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="269" y="60" text-anchor="middle">Supabase</text>
+      <rect x="320" y="44" width="96" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="368" y="60" text-anchor="middle">PostgreSQL</text>
+      <rect x="424" y="44" width="88" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="468" y="60" text-anchor="middle">REST APIs</text>
+
+      <rect x="20" y="76" width="74" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="57" y="92" fill="#86efac" text-anchor="middle">Docker</text>
+      <rect x="102" y="76" width="74" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="139" y="92" fill="#86efac" text-anchor="middle">Vercel</text>
+      <rect x="184" y="76" width="74" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="221" y="92" fill="#86efac" text-anchor="middle">Render</text>
+      <rect x="266" y="76" width="74" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="303" y="92" fill="#86efac" text-anchor="middle">Stripe</text>
+    </g>
+  </g>
+
+  <!-- 4. AUTH, TOOLS & CORE CS -->
+  <g transform="translate(608 182)">
+    <rect width="560" height="114" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-opacity="0.42"/>
+    <circle cx="536" cy="24" r="4" fill="#86efac">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.7s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="28" fill="#86efac" font-family="'Fira Code',monospace" font-size="11.5" font-weight="700" letter-spacing="1.5">04 // AUTH, SECURITY &amp; CORE CS</text>
+    <g font-family="'Fira Code',monospace" font-size="11" fill="#e6edf3">
+      <rect x="20" y="44" width="84" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="62" y="60" text-anchor="middle">Keycloak</text>
+      <rect x="112" y="44" width="68" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="146" y="60" text-anchor="middle">Clerk</text>
+      <rect x="188" y="44" width="60" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="218" y="60" text-anchor="middle">MMKV</text>
+      <rect x="256" y="44" width="112" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="312" y="60" text-anchor="middle">JWT · RBAC</text>
+      <rect x="376" y="44" width="124" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="438" y="60" text-anchor="middle">Row-Level Sec</text>
+
+      <rect x="20" y="76" width="56" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="48" y="92" fill="#86efac" text-anchor="middle">Git</text>
+      <rect x="84" y="76" width="74" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="121" y="92" fill="#86efac" text-anchor="middle">GitHub</text>
+      <rect x="166" y="76" width="152" height="24" rx="6" fill="#050b07" stroke="#14532d"/><text x="242" y="92" fill="#86efac" text-anchor="middle">DSA · OOP · DBMS · OS</text>
+    </g>
+  </g>
+</svg>
