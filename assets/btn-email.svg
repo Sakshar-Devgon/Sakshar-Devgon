@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="24" viewBox="0 0 84 24" role="img" aria-label="Email">
+  <rect width="84" height="24" rx="4" fill="#0B110E" stroke="#30363D" stroke-width="1"/>
+  <!-- Real 4-color Gmail M logo -->
+  <g transform="translate(8 5)">
+    <path fill="#4285F4" d="M1 12.2h2.4V6.4L0 3.8v7.4c0 .55.45 1 1 1z"/>
+    <path fill="#34A853" d="M12.6 12.2H15c.55 0 1-.45 1-1V3.8l-3.4 2.6v5.8z"/>
+    <path fill="#FBBC05" d="M12.6 2.2v4.2L16 3.8V2.5c0-1.24-1.41-1.94-2.4-1.2l-1 .9z"/>
+    <path fill="#EA4335" d="M3.4 6.4V2.2L8 5.6l4.6-3.4v4.2L8 9.8 3.4 6.4z"/>
+    <path fill="#C5221F" d="M0 2.5v1.3l3.4 2.6V2.2l-1-.9C1.41.56 0 1.26 0 2.5z"/>
+  </g>
+  <text x="53" y="15.5" fill="#E6EDF3" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="0.8">EMAIL</text>
+</svg>

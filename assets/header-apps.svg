@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" role="img" aria-label="Production Apps">
+  <defs>
+    <linearGradient id="hdrBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#050b07"/>
+      <stop offset="0.6" stop-color="#030705"/>
+      <stop offset="1" stop-color="#020403" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lineG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#4ade80" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="64" rx="12" fill="url(#hdrBg)"/>
+  <line x1="0" y1="62" x2="1200" y2="62" stroke="url(#lineG)" stroke-width="1.5"/>
+
+  <!-- Animated iPhone + Dynamic Island Icon -->
+  <g transform="translate(18 10)">
+    <rect x="0" y="0" width="28" height="44" rx="7" fill="#030705" stroke="#4ade80" stroke-width="1.8"/>
+    <!-- Animated Dynamic Island -->
+    <rect x="7" y="4" width="14" height="4" rx="2" fill="#22c55e">
+      <animate attributeName="width" values="10;18;10" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="9;5;9" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Live App Screen Bars -->
+    <rect x="5" y="13" width="18" height="9" rx="2.5" fill="#16a34a" fill-opacity="0.65"/>
+    <rect x="5" y="25" width="8" height="8" rx="2" fill="#22c55e" fill-opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.35;0.85" dur="2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="15" y="25" width="8" height="8" rx="2" fill="#4ade80" fill-opacity="0.55"/>
+    <!-- Home Indicator -->
+    <rect x="9" y="38" width="10" height="2" rx="1" fill="#86efac" fill-opacity="0.8"/>
+  </g>
+
+  <text x="64" y="30" fill="#4ade80" font-family="'Fira Code',monospace" font-size="11" font-weight="700" letter-spacing="3">// SHIPPED TO STORES</text>
+  <text x="64" y="52" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="0.5">Production Apps</text>
+
+  <!-- Live Pulse Pill -->
+  <rect x="1040" y="19" width="136" height="26" rx="13" fill="#052e16" fill-opacity="0.7" stroke="#22c55e" stroke-opacity="0.5"/>
+  <circle cx="1058" cy="32" r="4" fill="#4ade80">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1116" y="36" fill="#86efac" font-family="'Fira Code',monospace" font-size="10.5" font-weight="700" text-anchor="middle">IOS · ANDROID</text>
+</svg>

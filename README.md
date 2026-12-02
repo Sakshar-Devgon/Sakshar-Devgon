@@ -2,10 +2,16 @@
   <img src="./banner.svg" width="100%" alt="Sakshar Devgon — Mobile & Full-Stack Engineer"/>
   <br/><br/>
 
-  <a href="https://sakshardevgon.vercel.app"><img src="https://img.shields.io/badge/🌐_PORTFOLIO-16A34A?style=for-the-badge&labelColor=050A07" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/sakshar-devgon-029568250/"><img src="https://img.shields.io/badge/💼_LINKEDIN-050A07?style=for-the-badge&logo=linkedin&logoColor=4ADE80" alt="LinkedIn"/></a>
-  <a href="mailto:Sakshardevgon08@gmail.com"><img src="https://img.shields.io/badge/✉️_EMAIL-050A07?style=for-the-badge&logo=gmail&logoColor=22C55E" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Sakshar-Devgon&label=VIEWS&color=16A34A&style=for-the-badge&labelColor=050A07" alt="Profile views"/>
+  <a href="https://sakshardevgon.vercel.app"><img height="24" src="./assets/btn-portfolio.svg" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/sakshar-devgon-029568250/"><img height="24" src="./assets/btn-linkedin.svg" alt="LinkedIn"/></a>
+  <a href="mailto:Sakshardevgon08@gmail.com"><img height="24" src="./assets/btn-email.svg" alt="Email"/></a>
+  <img height="24" src="https://komarev.com/ghpvc/?username=Sakshar-Devgon&label=VIEWS&color=16A34A&style=flat-square&labelColor=050A07" alt="Profile views"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/tech-dock.svg" width="100%" alt="Animated Tech Stack Dock — Android, iOS, React Native, Expo, Kotlin, Jetpack Compose, Xcode, CocoaPods, TypeScript, JavaScript, Java, C, React.js, Tailwind CSS, shadcn/ui, Three.js, HTML5, CSS3, Spring Boot, Firebase, Supabase, PostgreSQL, Keycloak, Clerk, Docker, Git, GitHub, Vercel, Render"/>
 </div>
 
 <br/>
@@ -16,7 +22,9 @@
 
 <br/>
 
-## 📲 Production Apps
+<div align="center">
+  <img src="./assets/header-apps.svg" width="100%" alt="Production Apps"/>
+</div>
 
 <div align="center">
   <table>
@@ -45,14 +53,6 @@
 
 <br/>
 
-## 🧰 Tech Arsenal
-
-<div align="center">
-  <img src="./assets/tech-orbit.svg" width="100%" alt="Animated orbiting technologies: Kotlin, Java, React Native, Spring Boot, PostgreSQL, Firebase, TypeScript, Swift, and Supabase"/>
-</div>
-
-<br/>
-
 <details>
   <summary><b>⚡ Explore Full Tech Stack Matrix</b></summary>
   <br/>
@@ -60,11 +60,12 @@
   | Area | Stack |
   | :--- | :--- |
   | **Languages** | `Kotlin` · `Java` · `TypeScript` · `JavaScript` · `C` · `SQL` |
-  | **Mobile** | `Android` · `Jetpack Compose` · `React Native CLI` · `React Native (Expo)` · `iOS SDK` · `Xcode` |
-  | **iOS Release** | `CocoaPods` · `Swift Package Manager` · `Code Signing` · `TestFlight` · `App Store Connect` |
-  | **Backend & Cloud** | `Spring Boot` · `PostgreSQL` · `Firebase` · `Supabase` · `REST APIs` · `Docker` |
-  | **Auth & Security** | `Keycloak` · `Clerk` · `Firebase Auth` · `JWT` · `RBAC` · `Row-Level Security` |
-  | **Core CS** | `Data Structures & Algorithms` · `OOP` · `DBMS` · `Operating Systems` |
+  | **Frontend** | `React.js` · `Tailwind CSS` · `shadcn/ui` · `Three.js` · `HTML5` · `CSS3` |
+  | **Mobile** | `Android` · `Jetpack Compose` · `React Native CLI` · `React Native (Expo)` · `iOS SDK` · `Xcode` · `iOS Simulator` |
+  | **iOS Release** | `CocoaPods` · `Swift Package Manager (SPM)` · `Code Signing` · `TestFlight` · `App Store Connect` |
+  | **Backend & Cloud** | `Spring Boot` · `Firebase` · `Supabase` · `PostgreSQL` · `REST APIs` · `Docker` · `Vercel` · `Render` |
+  | **Auth & Security** | `Keycloak` · `Clerk` · `Firebase Auth` · `JWT` · `RBAC` · `Row-Level Security (RLS)` |
+  | **Tools & Core CS** | `Git` · `GitHub` · `Data Structures & Algorithms` · `OOP` · `DBMS` · `Operating Systems` |
 </details>
 
 <br/>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" role="img" aria-label="Tech Arsenal">
+  <defs>
+    <linearGradient id="hdrBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#050b07"/>
+      <stop offset="0.6" stop-color="#030705"/>
+      <stop offset="1" stop-color="#020403" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lineG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#4ade80" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="64" rx="12" fill="url(#hdrBg)"/>
+  <line x1="0" y1="62" x2="1200" y2="62" stroke="url(#lineG)" stroke-width="1.5"/>
+
+  <!-- Animated Orbital Core Icon -->
+  <g transform="translate(32 32)">
+    <circle cx="0" cy="0" r="16" fill="#030705" stroke="#22c55e" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="4 3">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="6" fill="#4ade80">
+      <animate attributeName="r" values="5;7;5" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="64" y="30" fill="#4ade80" font-family="'Fira Code',monospace" font-size="11" font-weight="700" letter-spacing="3">// STACK &amp; ARCHITECTURE</text>
+  <text x="64" y="52" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="0.5">Tech Arsenal</text>
+</svg>
