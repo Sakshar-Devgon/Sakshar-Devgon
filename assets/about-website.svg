@@ -48,17 +48,17 @@
   </g>
 
   <!-- Terminal Specs -->
-  <g font-family="'Fira Code',monospace" font-size="14">
-    <text x="194" y="88"><tspan fill="#4ade80" font-weight="700">sakshar</tspan><tspan fill="#6b7280">@</tspan><tspan fill="#4ade80" font-weight="700">github</tspan></text>
-    <text x="194" y="104" fill="#166534">──────────────────────────────────────────────</text>
-    <text x="194" y="130"><tspan fill="#22c55e" font-weight="700">Role    </tspan><tspan fill="#6b7280">: </tspan><tspan fill="#e6edf3">App Developer @ EnergXIQ (Jakson Green)</tspan></text>
-    <text x="194" y="156"><tspan fill="#22c55e" font-weight="700">Focus   </tspan><tspan fill="#6b7280">: </tspan><tspan fill="#e6edf3">React Native CLI · Secure Auth · REST APIs</tspan></text>
-    <text x="194" y="182"><tspan fill="#22c55e" font-weight="700">Native  </tspan><tspan fill="#6b7280">: </tspan><tspan fill="#e6edf3">Kotlin · Jetpack Compose · Spring Boot</tspan></text>
-    <text x="194" y="208"><tspan fill="#22c55e" font-weight="700">Learning</tspan><tspan fill="#6b7280">: </tspan><tspan fill="#e6edf3">iOS SDK · Xcode · TestFlight Releases</tspan></text>
-    <text x="194" y="234"><tspan fill="#22c55e" font-weight="700">Visuals </tspan><tspan fill="#6b7280">: </tspan><tspan fill="#e6edf3">Plant-level Solar Telemetry &amp; Dashboards</tspan></text>
-    <text x="194" y="260"><tspan fill="#22c55e" font-weight="700">Status  </tspan><tspan fill="#6b7280">: </tspan><tspan fill="#86efac">Shipping production mobile apps daily</tspan></text>
-    <text x="194" y="294"><tspan fill="#22c55e" font-weight="700">$ </tspan><tspan fill="#9ca3af">whoami --verbose</tspan></text>
-    <rect x="352" y="280" width="9" height="16" fill="#4ade80">
+  <g font-family="'Fira Code',monospace" font-size="15">
+    <text x="180" y="86"><tspan fill="#4ade80" font-weight="700">sakshar</tspan><tspan fill="#6b7280">@</tspan><tspan fill="#4ade80" font-weight="700">github</tspan></text>
+    <text x="180" y="102" fill="#166534">───────────────────────────────────────────────</text>
+    <text x="180" y="128"><tspan fill="#22c55e" font-weight="700">Role    </tspan><tspan fill="#6b7280">: </tspan><tspan fill="#e6edf3">App Developer @ EnergXIQ (Jakson Green)</tspan></text>
+    <text x="180" y="155"><tspan fill="#22c55e" font-weight="700">Focus   </tspan><tspan fill="#6b7280">: </tspan><tspan fill="#e6edf3">React Native CLI · Secure Auth · REST APIs</tspan></text>
+    <text x="180" y="182"><tspan fill="#22c55e" font-weight="700">Native  </tspan><tspan fill="#6b7280">: </tspan><tspan fill="#e6edf3">Kotlin · Jetpack Compose · Spring Boot</tspan></text>
+    <text x="180" y="209"><tspan fill="#22c55e" font-weight="700">Learning</tspan><tspan fill="#6b7280">: </tspan><tspan fill="#e6edf3">iOS SDK · Xcode · TestFlight Releases</tspan></text>
+    <text x="180" y="236"><tspan fill="#22c55e" font-weight="700">Visuals </tspan><tspan fill="#6b7280">: </tspan><tspan fill="#e6edf3">Plant-level Solar Telemetry &amp; Dashboards</tspan></text>
+    <text x="180" y="263"><tspan fill="#22c55e" font-weight="700">Status  </tspan><tspan fill="#6b7280">: </tspan><tspan fill="#86efac">Shipping production mobile apps daily</tspan></text>
+    <text x="180" y="297"><tspan fill="#22c55e" font-weight="700">$ </tspan><tspan fill="#9ca3af">whoami --verbose</tspan></text>
+    <rect x="352" y="283" width="9" height="16" fill="#4ade80">
       <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
     </rect>
   </g>
@@ -72,8 +72,8 @@
       <animateTransform attributeName="transform" type="rotate" from="0 752 69" to="360 752 69" dur="6s" repeatCount="indefinite"/>
     </circle>
     <text x="752" y="74" fill="#4ade80" font-family="'Fira Code',monospace" font-size="14" font-weight="800" text-anchor="middle">02</text>
-    <text x="794" y="61" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="18.5" font-weight="700">Production Mobile Apps</text>
-    <text x="794" y="84" fill="#9ca3af" font-family="'Fira Code',monospace" font-size="13.5">CMS Business &amp; Q-Inspect @ EnergXIQ</text>
+    <text x="794" y="61" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700">Production Mobile Apps</text>
+    <text x="794" y="86" fill="#9ca3af" font-family="'Fira Code',monospace" font-size="14.5">CMS Business &amp; Q-Inspect @ EnergXIQ</text>
   </g>
 
   <!-- Card 2 -->
@@ -84,8 +84,8 @@
       <animateTransform attributeName="transform" type="rotate" from="360 752 175" to="0 752 175" dur="7s" repeatCount="indefinite"/>
     </circle>
     <text x="752" y="180" fill="#34d399" font-family="'Fira Code',monospace" font-size="12" font-weight="800" text-anchor="middle">200+</text>
-    <text x="794" y="167" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="18.5" font-weight="700">DSA Problems Solved</text>
-    <text x="794" y="190" fill="#9ca3af" font-family="'Fira Code',monospace" font-size="13.5">LeetCode &amp; GeeksforGeeks · Core CS</text>
+    <text x="794" y="167" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700">DSA Problems Solved</text>
+    <text x="794" y="192" fill="#9ca3af" font-family="'Fira Code',monospace" font-size="14.5">LeetCode &amp; GeeksforGeeks · Core CS</text>
   </g>
 
   <!-- Card 3 -->
@@ -96,7 +96,7 @@
       <animateTransform attributeName="transform" type="rotate" from="0 752 281" to="360 752 281" dur="5s" repeatCount="indefinite"/>
     </circle>
     <text x="752" y="286" fill="#86efac" font-family="'Fira Code',monospace" font-size="12" font-weight="800" text-anchor="middle">TOP5</text>
-    <text x="794" y="273" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="18.5" font-weight="700">Hackforge 2025 Finalist</text>
-    <text x="794" y="296" fill="#9ca3af" font-family="'Fira Code',monospace" font-size="13.5">Top 5 / 25 teams · Maps + Stripe</text>
+    <text x="794" y="273" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700">Hackforge 2025 Finalist</text>
+    <text x="794" y="298" fill="#9ca3af" font-family="'Fira Code',monospace" font-size="14.5">Top 5 / 25 teams · Maps + Stripe</text>
   </g>
 </svg>

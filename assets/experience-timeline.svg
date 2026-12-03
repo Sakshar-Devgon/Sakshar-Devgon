@@ -32,10 +32,10 @@
   <rect x="102" y="64" width="1058" height="106" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-opacity="0.5"/>
   <rect x="990" y="80" width="146" height="24" rx="12" fill="#052e16" stroke="#22c55e" stroke-opacity="0.6"/>
   <text x="1063" y="96" fill="#86efac" font-family="'Fira Code',monospace" font-size="10.5" font-weight="700" text-anchor="middle">AUG 2026 – PRESENT</text>
-  <text x="128" y="96" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700">App Developer</text>
-  <text x="282" y="96" fill="#4ade80" font-family="'Fira Code',monospace" font-size="14.5" font-weight="600">·  EnergXIQ (Jakson Green)</text>
-  <text x="128" y="126" fill="#9ca3af" font-family="'Segoe UI',Arial,sans-serif" font-size="15">Developing production-grade mobile applications with React Native CLI, Keycloak + MMKV authentication,</text>
-  <text x="128" y="149" fill="#9ca3af" font-family="'Segoe UI',Arial,sans-serif" font-size="15">REST API integration, quality inspection (NCR) workflows, and plant-level solar energy data visualization.</text>
+  <text x="128" y="96" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="21.5" font-weight="700">App Developer</text>
+  <text x="292" y="96" fill="#4ade80" font-family="'Fira Code',monospace" font-size="15.5" font-weight="600">·  EnergXIQ (Jakson Green)</text>
+  <text x="128" y="126" fill="#9ca3af" font-family="'Segoe UI',Arial,sans-serif" font-size="16">Developing production-grade mobile applications with React Native CLI, Keycloak + MMKV authentication,</text>
+  <text x="128" y="150" fill="#9ca3af" font-family="'Segoe UI',Arial,sans-serif" font-size="16">REST API integration, quality inspection (NCR) workflows, and plant-level solar energy data visualization.</text>
 
   <!-- Node 2 (Past) -->
   <circle cx="68" cy="236" r="8" fill="#052e16" stroke="#16a34a" stroke-width="2"/>
@@ -44,9 +44,9 @@
   <!-- Experience Card 2 (Full Width) -->
   <rect x="102" y="188" width="1058" height="106" rx="14" fill="url(#cardBg)" stroke="#166534" stroke-opacity="0.55"/>
   <rect x="990" y="204" width="146" height="24" rx="12" fill="#08120c" stroke="#166534"/>
-  <text x="1063" y="220" fill="#9ca3af" font-family="'Fira Code',monospace" font-size="10.5" font-weight="600" text-anchor="middle">SEP 2025 – DEC 2025</text>
-  <text x="128" y="220" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700">App Developer Intern</text>
-  <text x="346" y="220" fill="#22c55e" font-family="'Fira Code',monospace" font-size="14.5" font-weight="600">·  EnergXIQ (Jakson Green)</text>
-  <text x="128" y="250" fill="#9ca3af" font-family="'Segoe UI',Arial,sans-serif" font-size="15">Built modular React Native CLI features, optimized REST API response mapping and network error handling,</text>
-  <text x="128" y="273" fill="#9ca3af" font-family="'Segoe UI',Arial,sans-serif" font-size="15">and implemented secure token handling, session validation, and encrypted local storage with MMKV.</text>
+  <text x="1063" y="220" fill="#9ca3af" font-family="'Fira Code',monospace" font-size="11" font-weight="600" text-anchor="middle">SEP 2025 – DEC 2025</text>
+  <text x="128" y="220" fill="#e6edf3" font-family="'Segoe UI',Arial,sans-serif" font-size="21.5" font-weight="700">App Developer Intern</text>
+  <text x="362" y="220" fill="#22c55e" font-family="'Fira Code',monospace" font-size="15.5" font-weight="600">·  EnergXIQ (Jakson Green)</text>
+  <text x="128" y="250" fill="#9ca3af" font-family="'Segoe UI',Arial,sans-serif" font-size="16">Built modular React Native CLI features, optimized REST API response mapping and network error handling,</text>
+  <text x="128" y="274" fill="#9ca3af" font-family="'Segoe UI',Arial,sans-serif" font-size="16">and implemented secure token handling, session validation, and encrypted local storage with MMKV.</text>
 </svg>

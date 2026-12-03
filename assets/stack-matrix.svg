@@ -26,8 +26,8 @@
     <circle cx="536" cy="24" r="4" fill="#4ade80">
       <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="20" y="28" fill="#4ade80" font-family="'Fira Code',monospace" font-size="12.5" font-weight="700" letter-spacing="1.5">01 // MOBILE &amp; iOS RELEASE</text>
-    <g font-family="'Fira Code',monospace" font-size="12" fill="#e6edf3">
+    <text x="20" y="28" fill="#4ade80" font-family="'Fira Code',monospace" font-size="13.5" font-weight="700" letter-spacing="1.5">01 // MOBILE &amp; iOS RELEASE</text>
+    <g font-family="'Fira Code',monospace" font-size="12.5" fill="#e6edf3">
       <rect x="20" y="44" width="76" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="58" y="60" text-anchor="middle">Android</text>
       <rect x="104" y="44" width="52" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="130" y="60" text-anchor="middle">iOS</text>
       <rect x="164" y="44" width="128" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="228" y="60" text-anchor="middle">React Native CLI</text>
@@ -49,8 +49,8 @@
     <circle cx="536" cy="24" r="4" fill="#34d399">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.1s" repeatCount="indefinite"/>
     </circle>
-    <text x="20" y="28" fill="#34d399" font-family="'Fira Code',monospace" font-size="12.5" font-weight="700" letter-spacing="1.5">02 // LANGUAGES &amp; FRONTEND UI</text>
-    <g font-family="'Fira Code',monospace" font-size="12" fill="#e6edf3">
+    <text x="20" y="28" fill="#34d399" font-family="'Fira Code',monospace" font-size="13.5" font-weight="700" letter-spacing="1.5">02 // LANGUAGES &amp; FRONTEND UI</text>
+    <g font-family="'Fira Code',monospace" font-size="12.5" fill="#e6edf3">
       <rect x="20" y="44" width="96" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="68" y="60" text-anchor="middle">TypeScript</text>
       <rect x="124" y="44" width="96" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="172" y="60" text-anchor="middle">JavaScript</text>
       <rect x="228" y="44" width="58" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="257" y="60" text-anchor="middle">Java</text>
@@ -72,8 +72,8 @@
     <circle cx="536" cy="24" r="4" fill="#22c55e">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="20" y="28" fill="#22c55e" font-family="'Fira Code',monospace" font-size="12.5" font-weight="700" letter-spacing="1.5">03 // BACKEND, DATABASES &amp; CLOUD</text>
-    <g font-family="'Fira Code',monospace" font-size="12" fill="#e6edf3">
+    <text x="20" y="28" fill="#22c55e" font-family="'Fira Code',monospace" font-size="13.5" font-weight="700" letter-spacing="1.5">03 // BACKEND, DATABASES &amp; CLOUD</text>
+    <g font-family="'Fira Code',monospace" font-size="12.5" fill="#e6edf3">
       <rect x="20" y="44" width="104" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="72" y="60" text-anchor="middle">Spring Boot</text>
       <rect x="132" y="44" width="86" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="175" y="60" text-anchor="middle">Firebase</text>
       <rect x="226" y="44" width="86" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="269" y="60" text-anchor="middle">Supabase</text>
@@ -93,8 +93,8 @@
     <circle cx="536" cy="24" r="4" fill="#86efac">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.7s" repeatCount="indefinite"/>
     </circle>
-    <text x="20" y="28" fill="#86efac" font-family="'Fira Code',monospace" font-size="12.5" font-weight="700" letter-spacing="1.5">04 // AUTH, SECURITY &amp; CORE CS</text>
-    <g font-family="'Fira Code',monospace" font-size="12" fill="#e6edf3">
+    <text x="20" y="28" fill="#86efac" font-family="'Fira Code',monospace" font-size="13.5" font-weight="700" letter-spacing="1.5">04 // AUTH, SECURITY &amp; CORE CS</text>
+    <g font-family="'Fira Code',monospace" font-size="12.5" fill="#e6edf3">
       <rect x="20" y="44" width="84" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="62" y="60" text-anchor="middle">Keycloak</text>
       <rect x="112" y="44" width="68" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="146" y="60" text-anchor="middle">Clerk</text>
       <rect x="188" y="44" width="60" height="24" rx="6" fill="#050b07" stroke="#166534"/><text x="218" y="60" text-anchor="middle">MMKV</text>
