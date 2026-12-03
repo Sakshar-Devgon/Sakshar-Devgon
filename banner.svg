@@ -129,27 +129,27 @@
   <text x="60" y="196" font-family="'Segoe UI','Inter',Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="3" fill="url(#nameG)">SAKSHAR</text>
   <text x="60" y="278" font-family="'Segoe UI','Inter',Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="3" fill="url(#name2G)">DEVGON</text>
 
-  <text x="64" y="322" font-family="'Fira Code',monospace" font-size="18" letter-spacing="0.8" fill="#9ca3af">Android  ·  iOS  ·  React Native  ·  Spring Boot</text>
+  <text x="64" y="322" font-family="'Fira Code',monospace" font-size="20" letter-spacing="0.8" fill="#9ca3af">Android  ·  iOS  ·  React Native  ·  Spring Boot</text>
 
   <!-- Tech Pills -->
-  <g font-family="'Fira Code',monospace" font-size="12" font-weight="600" letter-spacing="1" text-anchor="middle">
-    <rect x="64" y="344" width="146" height="28" rx="6" fill="#052e16" fill-opacity="0.85" stroke="#22c55e" stroke-opacity="0.7"/>
-    <text x="137" y="362" fill="#86efac">JETPACK COMPOSE</text>
+  <g font-family="'Fira Code',monospace" font-size="13" font-weight="600" letter-spacing="0.8" text-anchor="middle">
+    <rect x="64" y="344" width="152" height="30" rx="6" fill="#052e16" fill-opacity="0.85" stroke="#22c55e" stroke-opacity="0.7"/>
+    <text x="140" y="363" fill="#86efac">JETPACK COMPOSE</text>
 
-    <rect x="222" y="344" width="84" height="28" rx="6" fill="#052e16" fill-opacity="0.7" stroke="#16a34a" stroke-opacity="0.7"/>
-    <text x="264" y="362" fill="#4ade80">KOTLIN</text>
+    <rect x="228" y="344" width="88" height="30" rx="6" fill="#052e16" fill-opacity="0.7" stroke="#16a34a" stroke-opacity="0.7"/>
+    <text x="272" y="363" fill="#4ade80">KOTLIN</text>
 
-    <rect x="318" y="344" width="80" height="28" rx="6" fill="#06281e" fill-opacity="0.8" stroke="#10b981" stroke-opacity="0.7"/>
-    <text x="358" y="362" fill="#6ee7b7">XCODE</text>
+    <rect x="328" y="344" width="84" height="30" rx="6" fill="#06281e" fill-opacity="0.8" stroke="#10b981" stroke-opacity="0.7"/>
+    <text x="370" y="363" fill="#6ee7b7">XCODE</text>
 
-    <rect x="410" y="344" width="124" height="28" rx="6" fill="#0b120e" stroke="#374151"/>
-    <text x="472" y="362" fill="#d1d5db">EXPO + CLI</text>
+    <rect x="424" y="344" width="128" height="30" rx="6" fill="#0b120e" stroke="#374151"/>
+    <text x="488" y="363" fill="#d1d5db">EXPO + CLI</text>
   </g>
 
   <!-- Terminal Prompt -->
-  <g font-family="'Fira Code',monospace" font-size="13">
-    <text x="64" y="408" fill="#6b7280">&gt; shipping production mobile apps @ <tspan fill="#4ade80">EnergXIQ (Jakson Green)</tspan></text>
-    <rect x="530" y="396" width="8" height="14" fill="#22c55e">
+  <g font-family="'Fira Code',monospace" font-size="15">
+    <text x="64" y="410" fill="#6b7280">&gt; shipping production mobile apps @ <tspan fill="#4ade80">EnergXIQ (Jakson Green)</tspan></text>
+    <rect x="588" y="396" width="9" height="16" fill="#22c55e">
       <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
     </rect>
   </g>
